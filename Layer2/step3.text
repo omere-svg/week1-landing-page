@@ -1,0 +1,7 @@
+Step 3: Context management
+- Constraint: keep no more than 500 tokens in active context at once.
+- This includes tool calls, message history, tool output, system prompts, and user prompts.
+- As the loop iterates, the context window can grow linearly or quadratically depending on tool output.
+- Add metadata to each message to keep track of session state, trajectory, and token burn.
+- Compaction approach: summarize older conversation segments and replace them with compact summaries.
+- Use LLM-generated summarization to preserve intent and key facts while reducing token usage.

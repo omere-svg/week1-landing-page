@@ -1,0 +1,4 @@
+step 4 prompt your agent to use all tools and see how it goess
+example "perform a. 3 step system audit followingthese exact constriants
+ constraint 1, .... constriant 3"
+ ensur that u have a run log that show u token usage, cost, compaction inf, number of steps and trajectories

@@ -1,0 +1,50 @@
+[
+  {
+    "email": "omererez15@gmail.com",
+    "loginEmail": "omer.e@fellowship.masterschool.com",
+    "fileName": "1780577945842-Omer_Erez_-_CV.docx.pdf",
+    "originalName": "Omer Erez - CV.docx.pdf",
+    "uploadDate": "2026-06-04T12:59:05.918Z",
+    "cvMetadata": {
+      "yearsOfExperience": 0,
+      "educationInstitution": "Ben-Gurion University | Reichman University",
+      "roles": [
+        "Software Engineer",
+        "Security Engineer"
+      ],
+      "skills": [
+        "OOP",
+        "Client-Server Architecture",
+        "Multi-threading",
+        "Memory Management",
+        "Communication",
+        "Problem Solving",
+        "Leadership",
+        "Self-learning",
+        "Works under pressure"
+      ],
+      "technologies": [
+        "Python",
+        "TypeScript",
+        "Java",
+        "C++",
+        "C",
+        "SQL",
+        "Git",
+        "Linux",
+        "Docker",
+        "Cursor",
+        "LLM APIs",
+        "Claude Code",
+        "Google Gemini",
+        "SMTP",
+        "IMAP"
+      ],
+      "preferredJobTypes": [
+        "Full-time",
+        "Student"
+      ]
+    },
+    "confirmedAt": "2026-06-04T12:59:13.356Z"
+  }
+]

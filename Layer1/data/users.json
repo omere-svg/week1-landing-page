@@ -1,0 +1,144 @@
+[
+  {
+    "id": "85223e5b-8de4-4640-888f-c6776d6b0527",
+    "email": "omererez15@gmail.com",
+    "createdAt": "2026-06-04T11:35:29.933Z",
+    "updatedAt": "2026-06-04T11:50:10.448Z",
+    "cvs": [
+      {
+        "id": "05495140-c923-4ef6-9155-018e3ac90f2f",
+        "label": "Main CV",
+        "originalName": "Omer Erez - CV.docx.pdf",
+        "storedName": "1780572929931-b6c9b1de92b4-Omer-Erez-CV.docx.pdf",
+        "path": "uploads/1780572929931-b6c9b1de92b4-Omer-Erez-CV.docx.pdf",
+        "mimetype": "application/pdf",
+        "size": 98801,
+        "uploadedAt": "2026-06-04T11:35:30.005Z",
+        "status": "extracted",
+        "extracted": {
+          "yearsOfExperience": 8,
+          "educationInstitution": "Ben-Gurion University",
+          "roles": [
+            "UX/UI Designer"
+          ],
+          "skills": [
+            "TypeScript",
+            "Python",
+            "Java",
+            "SQL",
+            "Docker",
+            "Git",
+            "Linux"
+          ],
+          "technologies": [
+            "TypeScript",
+            "Python",
+            "Java",
+            "SQL",
+            "Docker",
+            "Git",
+            "Linux"
+          ],
+          "preferredJobTypes": [
+            "UX/UI Designer",
+            "Backend roles",
+            "Cloud / DevOps roles"
+          ],
+          "summary": "8+ years of experience; likely fit for UX/UI Designer; key stack: TypeScript, Python, Java, SQL, Docker."
+        },
+        "confirmedMetadata": null
+      }
+    ],
+    "auth": {
+      "isLoggedIn": false,
+      "provider": null,
+      "loggedInAt": null
+    }
+  },
+  {
+    "id": "13004462-5922-4867-bce2-0d4519797fc5",
+    "email": "omer.e@fellowship.masterschool.com",
+    "phone": "0502156577",
+    "telegramTarget": "0502156577",
+    "auth": {
+      "isLoggedIn": false,
+      "provider": null,
+      "loggedInAt": null
+    },
+    "createdAt": "2026-06-04T11:50:45.588Z",
+    "updatedAt": "2026-06-04T11:51:49.619Z",
+    "cv": {
+      "id": "49c2bead-81ef-4bee-b32d-9b7bfcc2f619",
+      "originalName": "Omer Erez - CV.docx.pdf",
+      "storedName": "1780573845585-029c1e3f0af2-Omer-Erez-CV.docx.pdf",
+      "path": "uploads/1780573845585-029c1e3f0af2-Omer-Erez-CV.docx.pdf",
+      "mimetype": "application/pdf",
+      "size": 98801,
+      "uploadedAt": "2026-06-04T11:50:45.658Z",
+      "status": "confirmed",
+      "extracted": {
+        "yearsOfExperience": 8,
+        "educationInstitution": "Ben-Gurion University",
+        "roles": [
+          "UX/UI Designer"
+        ],
+        "skills": [
+          "TypeScript",
+          "Python",
+          "Java",
+          "SQL",
+          "Docker",
+          "Git",
+          "Linux"
+        ],
+        "technologies": [
+          "TypeScript",
+          "Python",
+          "Java",
+          "SQL",
+          "Docker",
+          "Git",
+          "Linux"
+        ],
+        "preferredJobTypes": [
+          "UX/UI Designer",
+          "Backend roles",
+          "Cloud / DevOps roles"
+        ],
+        "summary": "8+ years of experience; likely fit for UX/UI Designer; key stack: TypeScript, Python, Java, SQL, Docker."
+      },
+      "confirmedMetadata": {
+        "yearsOfExperience": 2,
+        "educationInstitution": "Ben-Gurion University",
+        "roles": [
+          "UX/UI Designer"
+        ],
+        "skills": [
+          "TypeScript",
+          "Python",
+          "Java",
+          "SQL",
+          "Docker",
+          "Git",
+          "Linux"
+        ],
+        "technologies": [
+          "TypeScript",
+          "Python",
+          "Java",
+          "SQL",
+          "Docker",
+          "Git",
+          "Linux"
+        ],
+        "preferredJobTypes": [
+          "UX/UI Designer",
+          "Backend roles",
+          "Cloud / DevOps roles"
+        ],
+        "summary": "8+ years of experience; likely fit for UX/UI Designer; key stack: TypeScript, Python, Java, SQL, Docker."
+      },
+      "confirmedAt": "2026-06-04T11:51:10.941Z"
+    }
+  }
+]

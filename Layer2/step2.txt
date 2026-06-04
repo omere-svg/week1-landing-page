@@ -1,0 +1,6 @@
+step 2:build a tool rregisrty
+define you cosum functions in json schema and pass them alongside your conversation
+map directly t oexecution blocls exmaple: {type: function, fuction: {paraneters: parameeter}}
+example tools: thef ile explorer tool(system i/o), the network diagnostic tool(subproccess cli), the hardware monitor tool(system mtrics)
+scurity pitfall: prompt injection - arbitrary code execution
+(e.g passing rm -rf). fix by passing a tokenized list

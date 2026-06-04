@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Tech Jobs Alert</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Telegram Tech Jobs Alert</h1>
+        <p id="login-status">Logged in as: Guest</p>
+    </header>
+    <main>
+        <section id="hero">
+            <h2>Your gateway to tech jobs in Israel</h2>
+            <button onclick="login('Google')">Login with Google</button>
+            <button onclick="login('Apple')">Login with Apple</button>
+        </section>
+        <section id="features">
+            <h3>Features</h3>
+            <ul>
+                <li>Real-time job alerts</li>
+                <li>Personalized job recommendations</li>
+                <li>Easy application process</li>
+            </ul>
+        </section>
+        <section id="upload">
+            <h3>Upload Your CV</h3>
+            <form id="upload-form">
+                <input type="email" id="email" placeholder="Enter your email" required>
+                <input type="file" id="cv" accept="application/pdf" required>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+        <section id="extracted-fields" style="display: none;">
+            <h3>Extracted Fields</h3>
+            <p>Name: <span id="extracted-name"></span></p>
+            <p>Email: <span id="extracted-email"></span></p>
+            <p>Position: <span id="extracted-position"></span></p>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

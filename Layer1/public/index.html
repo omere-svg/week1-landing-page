@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Telegram Job Alerts for Israeli Tech Jobs</title>
+  <meta name="description" content="Telegram-based job alerts for Israeli high-tech jobs, matched to your CV." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Home">
+      <span class="brand-mark">↗</span>
+      <span>TechJobPing</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#upload">Upload / Update CV</a>
+    </nav>
+
+    <div class="auth-widget" id="authWidget">
+      <span class="auth-dot guest" id="authDot"></span>
+      <span id="authText">Guest</span>
+      <button class="mini-button" id="openLoginButton" type="button">Log in</button>
+      <button class="mini-button hidden" id="logoutButton" type="button">Log out</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Telegram alerts for Israeli high-tech jobs</p>
+        <h1>Get relevant tech jobs in Telegram before they disappear.</h1>
+        <p class="hero-text">
+          TechJobPing scans Israeli company career pages and LinkedIn job posts every 5 minutes,
+          detects new, updated, and deleted roles, then sends you only the jobs that match your confirmed CV profile.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#upload">Upload or update CV</a>
+          <button class="button ghost" id="demoButton" type="button">See how it works</button>
+        </div>
+
+        <div class="demo-panel" id="demoPanel" hidden>
+          <ol>
+            <li><strong>Upload/update:</strong> Add your email, phone number, and one CV.</li>
+            <li><strong>Extract:</strong> Review years of experience, roles, skills, technologies, and job preferences.</li>
+            <li><strong>Log in:</strong> Use Google or Apple before confirming fields.</li>
+            <li><strong>Telegram:</strong> Alerts are sent to the phone number connected to your Telegram account.</li>
+          </ol>
+        </div>
+      </div>
+
+      <aside class="telegram-card" aria-label="Example Telegram job alert">
+        <div class="phone-bar"></div>
+        <p class="telegram-label">Telegram alert</p>
+        <h2>Backend Engineer · Tel Aviv</h2>
+        <p>
+          New role at a fintech startup. Strong match for Node.js, PostgreSQL, AWS,
+          and 4+ years backend experience.
+        </p>
+        <div class="match-row"><span>Match score</span><strong>92%</strong></div>
+        <a class="button full" href="#upload">Application link included</a>
+      </aside>
+    </section>
+
+    <section class="features" id="features" aria-labelledby="featuresTitle">
+      <div class="section-heading">
+        <p class="eyebrow">What it does</p>
+        <h2 id="featuresTitle">Fewer alerts. Better matches. Faster applications.</h2>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card"><span>01</span><h3>5-minute scans</h3><p>Monitor Israeli tech job sources frequently, including career pages and LinkedIn posts in Israel.</p></article>
+        <article class="feature-card"><span>02</span><h3>Change detection</h3><p>Track new, updated, and deleted jobs so stale openings do not waste your time.</p></article>
+        <article class="feature-card"><span>03</span><h3>One CV profile</h3><p>Upload or update one CV. The latest CV replaces the previous CV metadata for matching.</p></article>
+        <article class="feature-card"><span>04</span><h3>Telegram delivery</h3><p>Add your phone number so the system knows who should receive Telegram job alerts.</p></article>
+      </div>
+    </section>
+
+    <section class="form-section" id="upload" aria-labelledby="uploadTitle">
+      <div class="form-copy">
+        <p class="eyebrow">Upload or update</p>
+        <h2 id="uploadTitle">One form for new users and existing users.</h2>
+        <p>
+          Enter your email, phone number, and upload one CV. If you are new, this creates your profile.
+          If you already exist, this updates your phone number and replaces your previous CV.
+        </p>
+        <p class="login-note">
+          You can browse as a guest and upload a CV, but you must log in with Google or Apple before confirming fields into the database.
+        </p>
+      </div>
+
+      <form class="card-form" id="cvForm">
+        <label>Email address<input name="email" type="email" placeholder="you@example.com" required /></label>
+        <label>Phone number for Telegram<input name="phone" type="tel" placeholder="+972 50 123 4567" required /></label>
+        <label>Upload or update one CV<input name="cv" type="file" accept=".pdf,.docx,.txt,.md" required /></label>
+        <button class="button primary" type="submit">Upload / update CV</button>
+        <p class="form-note">Supported formats: PDF, DOCX, TXT, MD. One CV only. Max file size: 8MB.</p>
+      </form>
+    </section>
+
+    <section class="results" aria-live="polite" aria-labelledby="resultsTitle">
+      <div class="section-heading compact">
+        <p class="eyebrow">Extracted fields</p>
+        <h2 id="resultsTitle">Review fields, then log in to confirm.</h2>
+      </div>
+      <div id="statusMessage" class="status-message" role="status"></div>
+      <div id="cvResults" class="cv-results"></div>
+    </section>
+  </main>
+
+  <dialog class="login-modal" id="loginModal">
+    <form method="dialog" class="login-box">
+      <button class="close-button" value="cancel" aria-label="Close login modal">×</button>
+      <p class="eyebrow">Login required</p>
+      <h2>Log in to confirm CV fields</h2>
+      <p>For this prototype, Google and Apple login are simulated locally. In production, replace this with real OAuth.</p>
+      <label>Email address<input id="loginEmail" type="email" placeholder="you@example.com" required /></label>
+      <div class="login-actions">
+        <button class="button primary" id="googleLoginButton" type="button">Continue with Google</button>
+        <button class="button ghost" id="appleLoginButton" type="button">Continue with Apple</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer class="site-footer"><p>TechJobPing demo · Local prototype for Telegram-based Israeli tech job alerts.</p></footer>
+
+  <template id="cvCardTemplate">
+    <article class="cv-card">
+      <div class="cv-card-header">
+        <div><p class="eyebrow">Current CV profile</p><h3 data-file-name></h3></div>
+        <span class="pill" data-status>Extracted</span>
+      </div>
+      <p class="summary" data-summary></p>
+      <div class="profile-meta"><span data-email></span><span data-phone></span></div>
+      <div class="field-grid">
+        <label>Years of experience<input data-field="yearsOfExperience" type="number" min="0" max="50" /></label>
+        <label>Education institution<input data-field="educationInstitution" type="text" /></label>
+        <label>Roles<textarea data-field="roles" rows="2"></textarea></label>
+        <label>Skills<textarea data-field="skills" rows="2"></textarea></label>
+        <label>Technologies<textarea data-field="technologies" rows="2"></textarea></label>
+        <label>Preferred job types<textarea data-field="preferredJobTypes" rows="2"></textarea></label>
+      </div>
+      <button class="button primary confirm-button" type="button">Confirm these fields</button>
+      <p class="form-note">Confirming updates <code>data/users.json</code>. Login is required.</p>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
